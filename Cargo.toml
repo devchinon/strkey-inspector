@@ -1,0 +1,8 @@
+[package]
+name = "strkey-inspector"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Takes a Stellar address apart and checks it"
+
+[dependencies]
